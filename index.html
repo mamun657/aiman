@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Text To Speech Converter</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="hero">
+    <h1>Text To Speech <span>Converter</span></h1>
+
+    <textarea id="text" placeholder="Write anything here..."></textarea>
+
+    <div class="controls">
+      <div class="select-wrap">
+        <select id="voiceSelect" aria-label="Voice"></select>
+        <div class="caret">▾</div>
+      </div>
+
+      <div class="sliders">
+        <label>Rate <input id="rate" type="range" min="0.5" max="2" step="0.1" value="1" /></label>
+        <label>Pitch <input id="pitch" type="range" min="0" max="2" step="0.1" value="1" /></label>
+      </div>
+
+      <div class="buttons">
+        <button id="speak" class="primary">Listen</button>
+        <button id="pause">Pause</button>
+        <button id="resume">Resume</button>
+        <button id="stop">Stop</button>
+      </div>
+    </div>
+
+    <p class="hint">
+      If voices don’t appear, click the page or reload. Browsers load them asynchronously.
+    </p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
